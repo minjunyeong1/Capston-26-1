@@ -6,9 +6,6 @@
 
 학습을 시작하면 카메라로 개인별 기준을 설정합니다. 학습 중에는 여러 프레임에서 관찰한 얼굴 특징점을 종합해 집중 상태를 추정하고, 그 결과에 따라 화면 속 아바타 영상을 전환합니다.
 
-## 민준영의 기여
-
-상태 전환에 맞춰 아바타 영상을 재생하는 로직을 수정하고, 화면 속 화면(PiP) 모드에서 발생한 오류를 수정했습니다. [영상 재생 로직 변경](https://github.com/minjunyeong1/Capston-26-1/commit/512ec3aa5814afebe9f10ac34e4247c7dcf3f3ed) · [PiP 오류 수정](https://github.com/minjunyeong1/Capston-26-1/commit/3eec5a15bf2795366ff8f0c1d8ce70b28ef56404)
 
 ## 코드 구성
 
